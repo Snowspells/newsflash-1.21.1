@@ -1,0 +1,13 @@
+{
+  "itemGroup.newsflash": "Example Mod Tab",
+  "block.newsflash.example_block": "Example Block",
+  "item.newsflash.example_item": "Example Item",
+
+  "newsflash.configuration.title": "Newsflash Configs",
+  "newsflash.configuration.section.newsflash.common.toml": "Newsflash Configs",
+  "newsflash.configuration.section.newsflash.common.toml.title": "Newsflash Configs",
+  "newsflash.configuration.items": "Item List",
+  "newsflash.configuration.logDirtBlock": "Log Dirt Block",
+  "newsflash.configuration.magicNumberIntroduction": "Magic Number Text",
+  "newsflash.configuration.magicNumber": "Magic Number"
+}
